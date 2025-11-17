@@ -1,0 +1,4 @@
+We are building a website for someone who owns a business in which she travels around to historical reenactment events
+and sets up a coffee/tea shop in a large tent. The website would contain a page for selling her coffee/tea/and
+other handmade goods, a page with a calendar showing which events they will be attending in the future, and 
+also a blog in which they make posts about their process of making things, historical details about the process, etc.
